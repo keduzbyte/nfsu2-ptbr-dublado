@@ -16,6 +16,10 @@
 > Roda no **moto g54 5G (PowerVR)** e no **moto g47 5G (Mali)** — testado do zero
 > (desinstalar → instalar APK → jogar).
 
+> 📱 **Não tem PC?** Tem um guia passo a passo só para celular (baixar o APK,
+> baixar e extrair os dados com ZArchiver, dar a permissão e jogar, sem ADB):
+> **[docs/INSTALAR-SEM-PC.md](docs/INSTALAR-SEM-PC.md)**.
+
 Port nativo do **Need for Speed: Underground 2** (recompilação estática do
 `SPEED2.EXE` PC, projeto open-source
 [`mininxd/NFSU2-Revived-Android`](https://github.com/mininxd/NFSU2-Revived-Android))
@@ -67,17 +71,19 @@ O APK **não distribui os arquivos do jogo** (direitos autorais da EA). Você pr
 de uma cópia do **NFSU2 para PC dublado PT-BR** em `/sdcard/nfsu2/` do celular.
 O APK aplica as correções por cima automaticamente (datafix).
 
-**Pacote PC dublado PT-BR** (o usado neste projeto: `NFSU2_PC_Dublado_PTBR.7z`,
-~2,8 GB, senha `NFS` — contém `SPEED2.EXE` + pastas do jogo + dublagem IA):
+**Pacote PC dublado PT-BR** (o usado neste projeto: `.7z` de ~2,6–2,8 GB, senha
+**`NFS`** — contém `SPEED2.EXE` + pastas do jogo + dublagem IA). Escolha **uma**
+opção:
 
-- PortalPower (página oficial do pacote):
-  <https://portalpower.com.br/need-for-speed-underground-2-dublado-ptbr-download/>
-- Download direto “Dublagem 3.0 PTBR do NFSU2 para PC”:
+- **Opção 1 — MEGA (2,63 GB):**
+  <https://mega.nz/file/0aRTkYaS#aSLpdsmj_6-as42h3h2EFUfOr5eoiOGnrKxE-fFw7_8>
+- **Opção 2 — PortalPower / MediaFire** (“Dublagem 3.0 PTBR do NFSU2 para PC”):
   <https://portalpower.com.br/download/dublagem3-0-ptbr-nfsu2-pc/>
   (arquivo no MediaFire: <https://www.mediafire.com/file/4785zb48krlnaw2/NFSU2+DUBLADO+3.0.7z/file>)
-- Alternativas da mesma tradução/dublagem:
-  [MixMods](https://www.mixmods.com.br/2015/09/nfsu2-traducao-pt-br-nova/) ·
-  [romhacking.net.br (ZANIT — Google Drive)](https://drive.google.com/file/d/1bK6-SuaYb17MjwdvvYwWjO-PqfRRKoQO/view)
+- **Página de referência (KingTecnologia):**
+  <https://www.kingtecnologia.com/download-need-for-speed-underground-2-pc-legendado-e-dublado-em-portugues/>
+- **Tradução/dublagem (MixMods):**
+  <https://www.mixmods.com.br/2015/09/nfsu2-traducao-pt-br-nova/>
 
 **ISO PS2 dublada PT-BR (Google Drive — PortalPower)** — mesma dublagem, para
 emulador/console (PCSX2/OPL); **não é usada por este APK**, fica como referência:
@@ -93,17 +99,28 @@ com `SPEED2.EXE` na raiz) vai inteira para `/sdcard/nfsu2/` (cerca de 3,3 GB).
 
 ### Opção A — pelo celular (sem PC)
 
-1. Baixe o APK: [`apk/NFSU2-PTBR-v2.3.apk`](apk/NFSU2-PTBR-v2.3.apk) (ou na [Release](../../releases/tag/v2.3)).
-2. Instale o APK (se o sistema pedir, permita “instalar apps desconhecidos”).
-3. Copie os dados do jogo para **`/sdcard/nfsu2/`** (armazenamento interno →
-   pasta `nfsu2`), de modo que exista `/sdcard/nfsu2/SPEED2.EXE`.
+> 📖 **Guia completo, com todos os detalhes e solução de problemas:**
+> **[docs/INSTALAR-SEM-PC.md](docs/INSTALAR-SEM-PC.md)**
+
+Resumo:
+
+1. Baixe o APK: [Release v2.3](../../releases/tag/v2.3) →
+   `NFSU2-PTBR-v2.3.apk` (link direto:
+   <https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.3/NFSU2-PTBR-v2.3.apk>).
+2. Instale o APK (permita “instalar apps desconhecidos”; no aviso do Play
+   Protect use **Mais detalhes → Instalar sem análise**).
+3. Baixe o pacote PC dublado (seção [Download dos dados do jogo](#-download-dos-dados-do-jogo),
+   opção MEGA/MediaFire, senha `NFS`), extraia com o **ZArchiver** e copie o
+   conteúdo para **`/storage/emulated/0/nfsu2/`** de modo que exista
+   `/storage/emulated/0/nfsu2/SPEED2.EXE`.
 4. Abra o app **NFSU2 PT-BR** → toque em **“Alterar pasta do jogo”/“Escolher
    pasta”** e conceda **“Acesso a todos os arquivos”** (obrigatório para ler os
    dados em `/sdcard/nfsu2`).
 5. O launcher mostra **“Jogo pronto em /storage/emulated/0/nfsu2”** e instala o
    *datafix 2.3* + os scripts; **Modo Deus** já vem selecionado.
 6. Toque em **JOGAR**. Na abertura, use **PULAR CUTSCENE** (segure ~0,5 s) para
-   pular os vídeos; toque em **OK** no título.
+   pular os vídeos; toque em **OK** no título. No diálogo “Transmissão”, dê um
+   **toque rápido** em **Automática**.
 
 ### Opção B — pelo PC via ADB
 
@@ -259,6 +276,7 @@ arquivos sem cursor: `build/make_globalb_nocursor.py`,
 │   ├── NFSU2-PTBR-v2.3.apk          # APK final assinado (76 MB)
 │   └── cover_archive.jpg
 ├── docs/
+│   ├── INSTALAR-SEM-PC.md           # guia passo a passo só pelo celular
 │   ├── banner.jpg  demo.gif  architecture.svg
 │   └── screenshots/                 # launcher, título, corrida, free roam, FPS, handbrake…
 ├── build/
