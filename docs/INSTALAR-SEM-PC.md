@@ -12,7 +12,7 @@ usando só o celular Android. Sem PC, sem ADB, sem root.
 | 📱 **Celular** | Android 10 ou mais novo, **ARM64** (qualquer celular atual), com **Vulkan 1.1**. Testado no **moto g54 5G** e **moto g47 5G**. |
 | 💾 **Espaço livre** | **~7 GB** (2,6 GB do download + 3,3 GB extraído + 76 MB do APK). |
 | 📶 **Internet** | Wi-Fi (são ~2,7 GB de download). |
-| 🗜️ **App para extrair .7z** | **ZArchiver** (grátis na Play Store) — ou RAR/7-Zip. |
+| 🗜️ **App para extrair .7z** | **RAR** (RARLAB, grátis na Play Store). Obs.: o **ZArchiver** não aparece como compatível no Android 15 (Play Store diz “criado para uma versão mais antiga do Android”); o RAR funciona. |
 | ⏱️ **Tempo** | ~10–20 min (depende da velocidade da internet). |
 
 > ⚠️ **Importante:** o APK usa os dados da versão **PC** do NFSU2 (pasta com
@@ -27,42 +27,77 @@ usando só o celular Android. Sem PC, sem ADB, sem root.
    **<https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.3/NFSU2-PTBR-v2.3.apk>**
    (ou entre em <https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/tag/v2.3>
    e toque em `NFSU2-PTBR-v2.3.apk`).
-2. Aguarde o download terminar (76 MB) e toque no arquivo baixado (barra de
-   notificações ou app **Arquivos/Downloads**).
-3. O Android vai pedir permissão para instalar apps desconhecidos:
-   - toque em **Configurações** (ou **Permitir**) → ative **“Permitir de
-     fontes desconhecidas / Instalar apps desconhecidos”** para o navegador ou
-     para o gerenciador de arquivos → volte e toque em **Instalar**.
-4. Se aparecer o aviso do **Play Protect** (“A verificação do app é
-   recomendada…”), toque em **Mais detalhes** → **Instalar sem análise**.
-5. Abra o app **NFSU2 PT-BR** uma vez — ele pede acesso aos arquivos (passo 4).
-   Pode fechar por enquanto.
+2. O Chrome abre a página **Transferências** e pergunta:
+   **“O arquivo pode ser nocivo — Quer baixar ‘NFSU2-PTBR-v2.3.apk’ (75,93 MB)
+   de github.com mesmo assim?”** → toque em **Baixar mesmo assim**.
+3. Quando terminar (75,93 MB), toque no item **NFSU2-PTBR-v2.3.apk** na lista
+   de transferências. Vai abrir **“NFSU2 PT-BR — Quer instalar esse app?”** →
+   toque em **Instalar**.
+4. Vem o aviso do **Google Play Protect**: **“A verificação do app é
+   recomendada”** (o app não foi analisado pelo Play Protect).
+   - toque em **Mais detalhes**;
+   - **role a caixinha para cima** (o texto expande);
+   - vão aparecer três opções: **Instalar sem análise** (texto no meio),
+     **Verificar app** e **Não instalar app** → toque em **Instalar sem
+     análise**.
+5. Aguarde “App instalado”. Abra o app **NFSU2 PT-BR** uma vez — ele vai pedir
+   acesso aos arquivos (passo 4). Pode fechar por enquanto.
 
-> Dica: se o botão “Instalar” não aparecer, verifique em
-> **Configurações → Apps → Acesso especial → Instalar apps desconhecidos**.
+> Não apareceu pedido de “instalar apps desconhecidos”? No Android 15 o
+> instalador do Chrome já abre a tela “Quer instalar esse app?” direto. Se
+> aparecer “Por segurança, seu telefone não tem permissão…”, vá em
+> **Configurações → Apps → Acesso especial → Instalar apps desconhecidos** e
+> libere para o **Chrome**.
 
 ---
 
-## Passo 2 — Baixar os dados do jogo (NFSU2 PC dublado PT-BR, ~2,6 GB)
+## Passo 2 — Baixar os dados do jogo (NFSU2 PC dublado PT-BR, 2,81 GB)
 
-Escolha **uma** das opções (todas são o mesmo pacote PC dublado/legendado em
-português, arquivo `.7z` com senha **`NFS`**):
+O arquivo certo é o **`(2004) Need for Speed Underground 2.7z`** (2.806.816.362
+bytes; senha **`NFS`**). Ele contém o jogo PC completo + a pasta opcional de
+dublagem IA.
 
-- **Opção 1 — MEGA (2,63 GB):**
-  **<https://mega.nz/file/0aRTkYaS#aSLpdsmj_6-as42h3h2EFUfOr5eoiOGnrKxE-fFw7_8>**
-  - Baixe pelo navegador do celular ou pelo app **MEGA** (Play Store).
-  - O MEGA pode pedir login grátis ou esperar alguns minutos entre downloads.
-- **Opção 2 — PortalPower / MediaFire (Dublagem 3.0 PTBR para PC):**
-  <https://portalpower.com.br/download/dublagem3-0-ptbr-nfsu2-pc/>
-  → botão de download (MediaFire).
-- **Página de referência (KingTecnologia):**
-  <https://www.kingtecnologia.com/download-need-for-speed-underground-2-pc-legendado-e-dublado-em-portugues/>
+### Opção recomendada — Archive.org (sem cota, pode pausar/retomar) ✅
 
-O arquivo baixado tem nome parecido com `NFSU2 Dublado 3.0.7z` /
-`NFSU2_PC_Dublado_PTBR.7z` / `Need for Speed Underground 2.7z` (~2,6 GB).
+1. Abra no Chrome do celular:
+   **<https://archive.org/download/nfsunderground2-dublado-ptbr/%282004%29%20Need%20for%20Speed%20Underground%202.7z>**
+   O download começa na hora (**“Baixando o arquivo…”**, não pede login nem
+   cota).
+2. O arquivo vai para `/storage/emulated/0/Download/(2004) Need for Speed
+   Underground 2.7z` e leva ~10–15 min no Wi-Fi (2,81 GB).
+3. **Se o download ficar lento** (ex.: 40+ minutos restantes): abra o menu
+   **⋮ → Transferências** (ou `chrome://downloads`), toque em **pausar (❚❚)** e
+   depois em **retomar (▶)** — o Chrome abre uma conexão nova e a velocidade
+   volta ao normal (testado: caiu para ~0,3 MB/s e voltou para ~3–5 MB/s).
+4. Esse arquivo é exatamente o mesmo pacote validado neste projeto
+   (MD5 `d639426f6694578a10e5d47c76a68040`).
 
-> Se o navegador reclamar de espaço ou o download falhar, use o app **MEGA** e
-> confira se há ~7 GB livres em **Configurações → Armazenamento**.
+### Opção alternativa — MEGA (2,63 GB) — exige o app MEGA e tem cota grátis
+
+1. Abra o link no Chrome:
+   <https://mega.nz/file/0aRTkYaS#aSLpdsmj_6-as42h3h2EFUfOr5eoiOGnrKxE-fFw7_8>
+   No celular o MEGA **não baixa pelo navegador**; toque em **“Abrir no
+   aplicativo”** → Play Store → instale o app **MEGA** (grátis) → abra o link
+   no app.
+2. No app: **Fazer download** → permita notificações → **Começar a fazer o
+   download**.
+3. **Escolher a pasta:** o app não aceita a raiz nem a pasta Download
+   (“Não é possível usar essa pasta”) → toque em **CRIAR NOVA PASTA** → digite
+   `MEGA` → confirme → **USAR ESTA PASTA** → **PERMITIR** → **Sempre fazer o
+   download aqui**.
+4. ⚠️ **Atenção — cota:** o MEGA grátis estourou a cota no teste
+   (**“Cota de transferência excedida”**) depois de ~1,5 GB. Se acontecer:
+   espere a cota renovar (algumas horas) e tente retomar, ou use a opção do
+   **Archive.org** acima. O arquivo do MEGA é
+   `Need for Speed Underground 2 Dublado e Legendado.rar` (2,63 GB).
+
+### Não serve como jogo completo
+
+- **PortalPower / MediaFire “Dublagem 3.0”** (1,1 GB): é só o **patch de
+  dublagem** (pastas MOVIES/LANGUAGES/SPEECH…), **não** o jogo inteiro — só
+  serve para quem já tem o NFSU2 PC.
+- **Google Drive (ISO PS2)**: é a ISO de PS2 (emulador/console), **não** é
+  usada por este APK.
 
 ---
 
