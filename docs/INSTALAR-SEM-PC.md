@@ -179,7 +179,7 @@ No final a estrutura **precisa** ficar assim:
    - **“Jogo pronto em /storage/emulated/0/nfsu2”**
    - o preset **Modo Deus** já selecionado (toast “Modo Deus ativado: 60% de
      resolução, LOD mínimo…”)
-   - o launcher instala sozinho o **datafix 2.4** (texto PT-BR legível, sem seta
+   - o launcher instala sozinho o **datafix 2.3** (texto PT-BR legível, sem seta
      de mouse), os scripts e o **SDATA/profile.txt**.
 
    ![Launcher pronto](screenshots/12_launcher_jogo_pronto_sem_pc.jpg)
