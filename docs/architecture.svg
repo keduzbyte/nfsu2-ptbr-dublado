@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10141c"/>
+      <stop offset="1" stop-color="#070a0f"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c8e04a"/>
+    </marker>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7aa2ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <text x="30" y="42" fill="#ffffff" font-size="24" font-weight="bold">Arquitetura — NFSU2 PT-BR Dublado (APK nativo ARM64)</text>
+  <text x="30" y="66" fill="#8a94a6" font-size="13">SPEED2.EXE (x86-32) recompilado estaticamente para C99/Rust ARM64 · Direct3D 9 → DXVK Native 1.9.2b → Vulkan · sem emulador</text>
+
+  <!-- APK box -->
+  <rect x="30" y="88" width="1140" height="232" rx="14" fill="#141a24" stroke="#2c3648" stroke-width="1.5"/>
+  <text x="48" y="116" fill="#c8e04a" font-size="15" font-weight="bold">APK  NFSU2-PTBR-v2.3.apk  (Android 10+ · arm64-v8a · 76 MB)</text>
+
+  <!-- UI box -->
+  <rect x="48" y="130" width="330" height="96" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="62" y="153" fill="#ffffff" font-size="13" font-weight="bold">Camada Android (Java)</text>
+  <text x="62" y="173" fill="#b8c2d4" font-size="11.5">LauncherActivity — presets, Modo Deus, datafix</text>
+  <text x="62" y="190" fill="#b8c2d4" font-size="11.5">GameActivity — ponte JNI / inputs / overlay</text>
+  <text x="62" y="207" fill="#b8c2d4" font-size="11.5">RacingControlsView — botões NFS U2, FPS, HUD</text>
+
+  <!-- assets box -->
+  <rect x="392" y="130" width="250" height="96" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="406" y="153" fill="#ffffff" font-size="13" font-weight="bold">assets/ (embutido)</text>
+  <text x="406" y="173" fill="#b8c2d4" font-size="11.5">datafix/ — 6 arquivos corrigidos</text>
+  <text x="406" y="190" fill="#b8c2d4" font-size="11.5">scripts/ — WidescreenFix + ExtraOptions</text>
+  <text x="406" y="207" fill="#b8c2d4" font-size="11.5">config/ · ícones · news.txt</text>
+
+  <!-- jniLibs box -->
+  <rect x="656" y="130" width="496" height="96" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="670" y="153" fill="#ffffff" font-size="13" font-weight="bold">jniLibs/arm64-v8a (nativo)</text>
+  <text x="670" y="173" fill="#b8c2d4" font-size="11.5">libnfsu2_android.so — guest recompilado + DXVK 1.9.2b (patch PowerVR)</text>
+  <text x="670" y="190" fill="#b8c2d4" font-size="11.5">libgraphics_cache.so · libgame_core.so · libnfsu2_roam.so</text>
+  <text x="670" y="207" fill="#b8c2d4" font-size="11.5">libperf_cores.so · libnfsu2_diagnostics.so · hooks</text>
+
+  <!-- Modo Deus / dxvk.conf box -->
+  <rect x="48" y="238" width="330" height="68" rx="10" fill="#1c2618" stroke="#6f8f2e"/>
+  <text x="62" y="261" fill="#c8e04a" font-size="13" font-weight="bold">GodMode (preset "Modo Deus")</text>
+  <text x="62" y="279" fill="#c3d6a8" font-size="11.5">render 60% (1440×648) · LOD mínimo (registry) · sem crowd</text>
+  <text x="62" y="295" fill="#c3d6a8" font-size="11.5">dxvk.conf tunado · boost CPU/GPU (watchdog 300 ms)</text>
+
+  <!-- /sdcard/nfsu2 box -->
+  <rect x="392" y="238" width="760" height="68" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="406" y="261" fill="#ffffff" font-size="13" font-weight="bold">/sdcard/nfsu2  (dados do jogo — cópia própria do NFSU2 PC dublado PT-BR)</text>
+  <text x="406" y="279" fill="#b8c2d4" font-size="11.5">SPEED2.EXE · CARS/ · GLOBAL/ · FRONTEND/ · LANGUAGES/ · TRACKS/ · SOUND/ · MOVIES/ · scripts/</text>
+  <text x="406" y="295" fill="#b8c2d4" font-size="11.5">+ arquivos gerados: dxvk.conf, android_registry.dat, .datafix_2.3</text>
+
+  <!-- Arrow: assets -> sdcard -->
+  <path d="M517 226 L517 238" stroke="#7aa2ff" stroke-width="2" marker-end="url(#arr2)" fill="none"/>
+  <text x="527" y="235" fill="#7aa2ff" font-size="10.5">copia 1ª execução</text>
+
+  <!-- Arrow APK -> guest -->
+  <path d="M600 320 L600 356" stroke="#c8e04a" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+  <text x="610" y="343" fill="#c8e04a" font-size="11">lê dados / grava config</text>
+
+  <!-- Native pipeline -->
+  <rect x="30" y="360" width="1140" height="250" rx="14" fill="#141a24" stroke="#2c3648" stroke-width="1.5"/>
+  <text x="48" y="388" fill="#c8e04a" font-size="15" font-weight="bold">Pipeline de execução (thread do guest + DXVK)</text>
+
+  <rect x="48" y="404" width="250" height="86" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="62" y="427" fill="#ffffff" font-size="13" font-weight="bold">SPEED2.EXE recompilado</text>
+  <text x="62" y="445" fill="#b8c2d4" font-size="11.5">27.742 funções x86 → C99 ARM64</text>
+  <text x="62" y="461" fill="#b8c2d4" font-size="11.5">lógica do jogo, render, input, save</text>
+  <text x="62" y="477" fill="#b8c2d4" font-size="11.5">chamadas Direct3D 9 (d3d9.dll)</text>
+
+  <path d="M298 447 L336 447" stroke="#c8e04a" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+  <text x="298" y="438" fill="#c8e04a" font-size="10.5">D3D9</text>
+
+  <rect x="340" y="404" width="270" height="86" rx="10" fill="#1c2618" stroke="#6f8f2e"/>
+  <text x="354" y="427" fill="#c8e04a" font-size="13" font-weight="bold">DXVK Native 1.9.2b (patch)</text>
+  <text x="354" y="445" fill="#c3d6a8" font-size="11.5">D3D9 → Vulkan 1.1</text>
+  <text x="354" y="461" fill="#c3d6a8" font-size="11.5">cave_a: colorAttachmentCount real (0–8)</text>
+  <text x="354" y="477" fill="#c3d6a8" font-size="11.5">cave_b: blend attachmentCount real</text>
+
+  <path d="M612 447 L650 447" stroke="#c8e04a" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+  <text x="612" y="438" fill="#c8e04a" font-size="10.5">Vulkan</text>
+
+  <rect x="654" y="404" width="200" height="86" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="668" y="427" fill="#ffffff" font-size="13" font-weight="bold">libvulkan (loader)</text>
+  <text x="668" y="445" fill="#b8c2d4" font-size="11.5">→ driver da GPU</text>
+  <text x="668" y="461" fill="#b8c2d4" font-size="11.5">PowerVR BXM-8-256</text>
+  <text x="668" y="477" fill="#b8c2d4" font-size="11.5">ou Mali-G57 MC2</text>
+
+  <path d="M856 447 L894 447" stroke="#c8e04a" stroke-width="2" marker-end="url(#arr)" fill="none"/>
+
+  <rect x="898" y="404" width="254" height="86" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="912" y="427" fill="#ffffff" font-size="13" font-weight="bold">Tela / Surface (2400×1080)</text>
+  <text x="912" y="445" fill="#b8c2d4" font-size="11.5">swapchain + DxvkSwapchainBlitter</text>
+  <text x="912" y="461" fill="#b8c2d4" font-size="11.5">render 1440×648 (60%) → upscale</text>
+  <text x="912" y="477" fill="#b8c2d4" font-size="11.5">overlay: controles + FPS chip</text>
+
+  <!-- bottom row inside pipeline -->
+  <rect x="48" y="506" width="400" height="86" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="62" y="529" fill="#ffffff" font-size="13" font-weight="bold">RacingControlsView (overlay transparente)</text>
+  <text x="62" y="547" fill="#b8c2d4" font-size="11.5">GAS / BRAKE / N₂O / setas / handbrake desenhado</text>
+  <text x="62" y="563" fill="#b8c2d4" font-size="11.5">opacidade inteligente (100% → 44% só em movimento)</text>
+  <text x="62" y="579" fill="#b8c2d4" font-size="11.5">PULAR CUTSCENE · botão + chip de FPS · clique rápido = mouse</text>
+
+  <rect x="470" y="506" width="330" height="86" rx="10" fill="#1b2330" stroke="#3a4760"/>
+  <text x="484" y="529" fill="#ffffff" font-size="13" font-weight="bold">Android runtime</text>
+  <text x="484" y="547" fill="#b8c2d4" font-size="11.5">AAudio (DirectSound) · ADPF/PerformanceHint</text>
+  <text x="484" y="563" fill="#b8c2d4" font-size="11.5">PerformanceCores (A78) · GpuClockGovernor</text>
+  <text x="484" y="579" fill="#b8c2d4" font-size="11.5">libnfsu2_diagnostics (FPS/telemetria)</text>
+
+  <rect x="822" y="506" width="330" height="86" rx="10" fill="#1b2720" stroke="#4c7a52"/>
+  <text x="836" y="529" fill="#9be28a" font-size="13" font-weight="bold">Redes / extras</text>
+  <text x="836" y="547" fill="#b8c2d4" font-size="11.5">libnfsu2_roam.so — free roam online (Prometheus Adhoc)</text>
+  <text x="836" y="563" fill="#b8c2d4" font-size="11.5">libgraphics_cache / libgame_core — bootstrap e ponte</text>
+  <text x="836" y="579" fill="#b8c2d4" font-size="11.5">libperf_cores (Rust) — afinidade de núcleos</text>
+
+  <!-- Footer notes -->
+  <text x="30" y="646" fill="#8a94a6" font-size="12">Fluxo resumido:  dados em /sdcard/nfsu2  →  SPEED2.EXE recompilado (D3D9)  →  DXVK 1.9.2b  →  Vulkan  →  GPU  →  tela.</text>
+  <text x="30" y="670" fill="#8a94a6" font-size="12">O patch binário (build/patch_dxvk_powervr.py) corrige o bug do driver PowerVR em vkCreateGraphicsPipelines (referências VK_ATTACHMENT_UNUSED</text>
+  <text x="30" y="690" fill="#8a94a6" font-size="12">sobrando no fim do array) — funciona igual em Mali.</text>
+  <text x="30" y="724" fill="#5f6a7c" font-size="11">Dados do jogo (© EA) não fazem parte do APK: o usuário fornece a própria cópia do NFSU2 PC dublado PT-BR em /sdcard/nfsu2.</text>
+</svg>

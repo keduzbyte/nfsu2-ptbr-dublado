@@ -1,0 +1,48 @@
+# ============================================================
+# NFSU2 PT-BR Dublado — arquivos que NÃO vão para o GitHub
+# ============================================================
+
+# Dados do jogo (copyright EA) e arquivos pesados locais
+pc/
+origem/
+NFS_Underground 2 Dublado I.A PT-BR/
+NFS_Underground 2 Dublado I.A PT-BR.rar
+
+# Ferramentas / caches / artefatos de build locais
+build/tools/
+build/.gradle/
+build/prebuilt_check/
+build/releases/
+build/diag/
+build/font_atlas/
+build/__pycache__/
+build/*.png
+build/*.jar
+build/NetherSX2-*.apk
+build/SCPH-*.bin
+build/FrontB_*.lzc
+build/GlobalB_nocursor.lzc
+build/GLOBALB_nocursor.BUN
+build/us_FrontB_dec.bin
+build/NFSU2-Revived-Android/.git/
+build/NFSU2-Revived-Android/android/.gradle/
+build/NFSU2-Revived-Android/android/app/build/
+build/NFSU2-Revived-Android/android/local.properties
+build/NFSU2-Revived-Android/android/app/src/main/jniLibs/arm64-v8a/libnfsu2_android.so
+build/libnfsu2_android.so.orig
+build/libnfsu2_android_patched.so
+build/*.txt
+
+# APKs antigos/histórico (o APK final é apk/NFSU2-PTBR-v2.3.apk)
+apk/NFSU2-PTBR-v2.1.apk
+apk/NFSU2-PTBR-v2.2.apk
+apk/NFSU2-Revived-v1.1.beta1-arm64.apk
+apk/NFSU2-PTBR-v2.3.apk.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Código-fonte completo do upstream NFS U2 Revived (não é nosso; link no README)
+build/NFSU2-Revived-Android/*
+!build/NFSU2-Revived-Android/android
