@@ -6,8 +6,9 @@ PC dublado PT-BR e launcher/controles customizados em pt-BR. **Sem emulador.**
 
 ## Arquivos principais
 
-- `apk/NFSU2-PTBR-v2.3.apk` — APK final assinado (76 MB), `versionName 2.3-ptbr`,
-  `versionCode 230`. **Funciona nos dois celulares** (moto g54 PowerVR e moto g47 Mali).
+- `apk/NFSU2-PTBR-v2.4.apk` — APK final assinado (76 MB), `versionName 2.4-ptbr`,
+  `versionCode 240`. **Funciona nos dois celulares** (moto g54 PowerVR e moto g47 Mali).
+  A v2.4 cria automaticamente `nfsu2/SDATA/profile.txt` (exigido pelo core no boot).
 - `pc/game/Need for Speed - Underground 2/` — dados do jogo já corrigidos
   (é o que vai para `/sdcard/nfsu2/` no celular).
 - `build/NFSU2-Revived-Android/` — código-fonte do app Android usado no build.

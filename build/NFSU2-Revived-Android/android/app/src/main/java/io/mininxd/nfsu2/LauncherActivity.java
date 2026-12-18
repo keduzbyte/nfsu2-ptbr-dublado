@@ -508,6 +508,9 @@ public final class LauncherActivity extends Activity {
     private void ensureScriptsInstalled(File root) {
         if (!root.isDirectory()) return;
 
+        // O core recompilado (SPEED2.EXE) exige SDATA/profile.txt no boot.
+        ensureSdataProfile(root);
+
         // Preserve user-provided dinput8.dll and scripts/*.asi files for the ASI Modloader.
 
         // Install widescreen data file only
@@ -560,6 +563,29 @@ public final class LauncherActivity extends Activity {
             "LANGUAGES/LanguageTextures.bin",
             "LANGUAGES/English.bin"
     };
+
+    /**
+     * O core recompilado (SPEED2.EXE) exige que exista <gameRoot>/SDATA/profile.txt no boot;
+     * sem isso ele encerra com "Cannot read game directory: .../SDATA" ou
+     * "Empty game directory: .../SDATA". Cria a pasta e o arquivo ("ok") automaticamente
+     * se faltarem (importante em instalacoes novas feitas so com o APK + dados do jogo).
+     */
+    static void ensureSdataProfile(File root) {
+        if (root == null || !root.isDirectory()) return;
+        try {
+            File sdata = new File(root, "SDATA");
+            if (!sdata.isDirectory()) sdata.mkdirs();
+            File profile = new File(sdata, "profile.txt");
+            if (!profile.isFile() || profile.length() == 0) {
+                try (java.io.FileOutputStream fos = new java.io.FileOutputStream(profile)) {
+                    fos.write("ok\n".getBytes(java.nio.charset.StandardCharsets.US_ASCII));
+                }
+                android.util.Log.i("NFSU2", "SDATA/profile.txt criado em " + sdata.getAbsolutePath());
+            }
+        } catch (Exception e) {
+            android.util.Log.w("NFSU2", "Falha ao criar SDATA/profile.txt", e);
+        }
+    }
 
     private void ensureDataFixInstalled(File root) {
         if (root == null || !root.isDirectory()) return;
@@ -614,7 +640,7 @@ public final class LauncherActivity extends Activity {
         // optionsList.addView(optionRow("Freeroam Online (beta)", GameOptions.isRoamEnabled(this) ? "On" : "Off", this::toggleFreeRoam));
         // optionsList.addView(optionRow("Ghost Mode", GameOptions.isGhostModeEnabled(this) ? "On" : "Off", this::toggleGhostMode));
         optionsList.addView(optionRow(ptTitle("Online Server"), serverStatusSummary(), this::chooseOnlineServer));
-        optionsList.addView(optionRow("Sobre", "NFSU2 PT-BR 2.3 · Jogar", () -> message("NFSU2 PT-BR 2.3",
+        optionsList.addView(optionRow("Sobre", "NFSU2 PT-BR 2.4 · Jogar", () -> message("NFSU2 PT-BR 2.4",
                 "Need for Speed: Underground 2 — dublagem PT-BR (IA).\\nPort nativo ARM64 baseado no NFSU2 Revived (recompilação estática do SPEED2.EXE) com interface e controles otimizados para Android.\\n\\nJogo original © Electronic Arts. Distribuído apenas para uso pessoal com cópia própria do jogo.")));
     }
 

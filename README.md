@@ -3,21 +3,21 @@
 ![NFSU2 PT-BR Dublado — banner](docs/banner.jpg)
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.3--ptbr-c8e04a?style=flat-square">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-2.4--ptbr-c8e04a?style=flat-square">
   <img alt="Android" src="https://img.shields.io/badge/Android-10%2B%20(arm64--v8)-3ddc84?style=flat-square&logo=android&logoColor=white">
   <img alt="GPU" src="https://img.shields.io/badge/PowerVR%20%E2%9C%93%20%C2%B7%20Mali%20%E2%9C%93-7aa2ff?style=flat-square">
   <img alt="APK" src="https://img.shields.io/badge/APK-76%20MB%20%C2%B7%20sem%20emulador-ff9f43?style=flat-square">
-  <a href="../../releases/latest"><img alt="Release" src="https://img.shields.io/badge/release-v2.3-c8e04a?style=flat-square"></a>
+  <a href="../../releases/latest"><img alt="Release" src="https://img.shields.io/badge/release-v2.4-c8e04a?style=flat-square"></a>
 </p>
 
-> **APK pronto para baixar:** [`apk/NFSU2-PTBR-v2.3.apk`](apk/NFSU2-PTBR-v2.3.apk)
-> (76 MB, `versionName 2.3-ptbr`, `versionCode 230`) ou direto na
-> [Release v2.3](../../releases/tag/v2.3).
+> **APK pronto para baixar:** [`apk/NFSU2-PTBR-v2.4.apk`](apk/NFSU2-PTBR-v2.4.apk)
+> (76 MB, `versionName 2.4-ptbr`, `versionCode 240`) ou direto na
+> [Release v2.4](../../releases/tag/v2.4).
 > Roda no **moto g54 5G (PowerVR)** e no **moto g47 5G (Mali)** — testado do zero
 > (desinstalar → instalar APK → jogar).
 
 > 📱 **Não tem PC?** Tem um guia passo a passo só para celular (baixar o APK,
-> baixar e extrair os dados com ZArchiver, dar a permissão e jogar, sem ADB):
+> baixar e extrair os dados com o app RAR, dar a permissão e jogar, sem ADB):
 > **[docs/INSTALAR-SEM-PC.md](docs/INSTALAR-SEM-PC.md)**.
 
 Port nativo do **Need for Speed: Underground 2** (recompilação estática do
@@ -71,19 +71,24 @@ O APK **não distribui os arquivos do jogo** (direitos autorais da EA). Você pr
 de uma cópia do **NFSU2 para PC dublado PT-BR** em `/sdcard/nfsu2/` do celular.
 O APK aplica as correções por cima automaticamente (datafix).
 
-**Pacote PC dublado PT-BR** (o usado neste projeto: `.7z` de ~2,6–2,8 GB, senha
-**`NFS`** — contém `SPEED2.EXE` + pastas do jogo + dublagem IA). Escolha **uma**
-opção:
+O pacote é o **`(2004) Need for Speed Underground 2.7z`** — 2.806.816.362 bytes,
+MD5 `d639426f6694578a10e5d47c76a68040`, senha interna **`NFS`**. Contém o jogo
+PC completo **e** a pasta `(Opcional) 'Dublagem' por I.A` (vozes PT-BR):
 
-- **Opção 1 — MEGA (2,63 GB):**
-  <https://mega.nz/file/0aRTkYaS#aSLpdsmj_6-as42h3h2EFUfOr5eoiOGnrKxE-fFw7_8>
-- **Opção 2 — PortalPower / MediaFire** (“Dublagem 3.0 PTBR do NFSU2 para PC”):
-  <https://portalpower.com.br/download/dublagem3-0-ptbr-nfsu2-pc/>
-  (arquivo no MediaFire: <https://www.mediafire.com/file/4785zb48krlnaw2/NFSU2+DUBLADO+3.0.7z/file>)
+- **Opção 1 (recomendada) — Archive.org** (download direto, sem cota, retomável):
+  <https://archive.org/download/nfsunderground2-dublado-ptbr/%282004%29%20Need%20for%20Speed%20Underground%202.7z>
+- **Opção 2 — MEGA** (2,63 GB, `.rar`, *Need for Speed Underground 2 Dublado e
+  Legendado*): <https://mega.nz/file/0aRTkYaS#aSLpdsmj_6-as42h3h2EFUfOr5eoiOGnrKxE-fFw7_8>
+  — no celular só baixa pelo app **MEGA**, e a cota grátis pode estourar
+  (*Cota de transferência excedida*) em ~1,5 GB; se acontecer, use o Archive.org.
 - **Página de referência (KingTecnologia):**
   <https://www.kingtecnologia.com/download-need-for-speed-underground-2-pc-legendado-e-dublado-em-portugues/>
 - **Tradução/dublagem (MixMods):**
   <https://www.mixmods.com.br/2015/09/nfsu2-traducao-pt-br-nova/>
+
+> ⚠️ **Não é o jogo completo:** o arquivo “Dublagem 3.0 PTBR para PC” do
+> PortalPower/MediaFire (1,1 GB) é só o **patch de dublagem** (MOVIES/SPEECH…),
+> para quem já tem o NFSU2 PC.
 
 **ISO PS2 dublada PT-BR (Google Drive — PortalPower)** — mesma dublagem, para
 emulador/console (PCSX2/OPL); **não é usada por este APK**, fica como referência:
@@ -92,8 +97,9 @@ emulador/console (PCSX2/OPL); **não é usada por este APK**, fica como referên
 - Arquivo: `SLUS_210.65.NFS UND 2 DUB I.A.iso` · 2.874.605.568 bytes
 - SHA-256: `a5fb9f5cf40f9c351fd0c28ef1d8fd17265523a674f657eb4072e078b47061ec`
 
-Após extrair o pacote PC, a pasta do jogo (`Need for Speed - Underground 2`,
-com `SPEED2.EXE` na raiz) vai inteira para `/sdcard/nfsu2/` (cerca de 3,3 GB).
+Depois de extrair, copie o **conteúdo** da pasta do jogo (a que tem `SPEED2.EXE`)
+para `/sdcard/nfsu2/` (~3,2 GB) **e** o conteúdo de `(Opcional) 'Dublagem' por
+I.A` (MOVIES + SPEECH) por cima, substituindo (~0,8 GB).
 
 ## 📲 Como instalar — passo a passo
 
@@ -104,23 +110,25 @@ com `SPEED2.EXE` na raiz) vai inteira para `/sdcard/nfsu2/` (cerca de 3,3 GB).
 
 Resumo:
 
-1. Baixe o APK: [Release v2.3](../../releases/tag/v2.3) →
-   `NFSU2-PTBR-v2.3.apk` (link direto:
-   <https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.3/NFSU2-PTBR-v2.3.apk>).
-2. Instale o APK (permita “instalar apps desconhecidos”; no aviso do Play
-   Protect use **Mais detalhes → Instalar sem análise**).
-3. Baixe o pacote PC dublado (seção [Download dos dados do jogo](#-download-dos-dados-do-jogo),
-   opção MEGA/MediaFire, senha `NFS`), extraia com o **ZArchiver** e copie o
-   conteúdo para **`/storage/emulated/0/nfsu2/`** de modo que exista
-   `/storage/emulated/0/nfsu2/SPEED2.EXE`.
-4. Abra o app **NFSU2 PT-BR** → toque em **“Alterar pasta do jogo”/“Escolher
-   pasta”** e conceda **“Acesso a todos os arquivos”** (obrigatório para ler os
-   dados em `/sdcard/nfsu2`).
-5. O launcher mostra **“Jogo pronto em /storage/emulated/0/nfsu2”** e instala o
-   *datafix 2.3* + os scripts; **Modo Deus** já vem selecionado.
-6. Toque em **JOGAR**. Na abertura, use **PULAR CUTSCENE** (segure ~0,5 s) para
-   pular os vídeos; toque em **OK** no título. No diálogo “Transmissão”, dê um
-   **toque rápido** em **Automática**.
+1. Baixe o APK pelo Chrome: [Release v2.4](../../releases/tag/v2.4) →
+   `NFSU2-PTBR-v2.4.apk` (link direto:
+   <https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.4/NFSU2-PTBR-v2.4.apk>).
+   No aviso “O arquivo pode ser nocivo” → **Baixar mesmo assim**; depois
+   **Instalar**; no Play Protect → **Mais detalhes** → rolar → **Instalar sem
+   análise**.
+2. Baixe o pacote PC (seção [Download dos dados do jogo](#-download-dos-dados-do-jogo),
+   Archive.org, 2,81 GB; se lento, pause/retome em Transferências).
+3. Instale o **RAR** (RARLAB) e extraia: o 7z externo (sem senha) e depois
+   `Need for Speed - Underground 2.7z` (senha **`NFS`**).
+4. Copie o conteúdo da pasta mais interna para **`/storage/emulated/0/nfsu2/`**
+   (com `SPEED2.EXE` na raiz) e a dublagem `(Opcional) 'Dublagem' por I.A`
+   (MOVIES + SPEECH) por cima.
+5. Abra o app → **“Permitir acesso ao armazenamento”** → ative **“Acesso para
+   gerenciar todos os arquivos”** → volte. O launcher mostra **“Jogo pronto em
+   /storage/emulated/0/nfsu2”**, instala o *datafix* + scripts + `SDATA/profile.txt`
+   e deixa o **Modo Deus** selecionado.
+6. Toque em **JOGAR** → **PULAR CUTSCENE** (segure ~0,5 s) → **OK** no título →
+   Corrida Rápida → toque rápido em **Automática** → **VAI!** → segure **GAS**.
 
 ### Opção B — pelo PC via ADB
 
@@ -129,7 +137,7 @@ ADB=~/.local/opt/platform-tools/adb        # ou "adb" no PATH
 SERIAL=SEU_SERIAL                           # veja em: adb devices
 
 # 1) instalar o APK
-$ADB -s $SERIAL install --no-incremental apk/NFSU2-PTBR-v2.3.apk
+$ADB -s $SERIAL install --no-incremental apk/NFSU2-PTBR-v2.4.apk
 
 # 2) permissão de leitura de todos os arquivos (equivale a conceder nas Configurações)
 $ADB -s $SERIAL shell appops set io.mininxd.nfsu2 MANAGE_EXTERNAL_STORAGE allow
@@ -194,7 +202,8 @@ drift; só caem para 44% quando o carro está em movimento e sem toque por 2,6 s
 
 | Problema | Solução |
 |---|---|
-| Crash `SIGSEGV` em `vulkan.mtk.so`/`vkCreateGraphicsPipelines` no moto g54 | **Resolvido na v2.3** pelo patch DXVK (`build/patch_dxvk_powervr.py`). Use o APK v2.3 ou mais novo. |
+| Crash `SIGSEGV` em `vulkan.mtk.so`/`vkCreateGraphicsPipelines` no moto g54 | **Resolvido na v2.3** pelo patch DXVK (`build/patch_dxvk_powervr.py`). Use o APK v2.4 ou mais novo. |
+| “Cannot read game directory: …/SDATA” ou “Empty game directory: …/SDATA” | O core exige `nfsu2/SDATA/profile.txt` (conteúdo `ok`). O **APK v2.4** cria sozinho no launcher; na v2.3 ou anterior crie a pasta `SDATA` e o arquivo `profile.txt` com `ok`. |
 | Texto dos menus em blocos/corrompido | O datafix 2.3 corrige `GLOBALA.BUN`, `LanguageTextures.bin` etc. Verifique se `/sdcard/nfsu2/.datafix_2.3` existe e se o app tem “Acesso a todos os arquivos”. |
 | Seta de mouse aparecendo | Idem: datafix zera a textura `PC_CURSOR` em `GLOBALB.BUN`, `GlobalB.lzc` e `FrontB.lzc`. |
 | Launcher mostra “SPEED2.EXE não encontrado” | Os dados precisam estar em `/sdcard/nfsu2/SPEED2.EXE`; use “Escolher pasta do jogo” ou conceda acesso a todos os arquivos. |
@@ -273,7 +282,7 @@ arquivos sem cursor: `build/make_globalb_nocursor.py`,
 ```
 .
 ├── apk/
-│   ├── NFSU2-PTBR-v2.3.apk          # APK final assinado (76 MB)
+│   ├── NFSU2-PTBR-v2.4.apk          # APK final assinado (76 MB)
 │   └── cover_archive.jpg
 ├── docs/
 │   ├── INSTALAR-SEM-PC.md           # guia passo a passo só pelo celular
@@ -301,7 +310,7 @@ arquivos sem cursor: `build/make_globalb_nocursor.py`,
 > O `libnfsu2_android.so` (152 MB) passa do limite de 100 MB do GitHub, por
 > isso não fica no git — ele está **dentro do APK**. Para recompilar, extraia:
 > ```bash
-> unzip -p apk/NFSU2-PTBR-v2.3.apk lib/arm64-v8a/libnfsu2_android.so \
+> unzip -p apk/NFSU2-PTBR-v2.4.apk lib/arm64-v8a/libnfsu2_android.so \
 >   > build/NFSU2-Revived-Android/android/app/src/main/jniLibs/arm64-v8a/libnfsu2_android.so
 > ```
 > Ele já contém o patch PowerVR. Para partir do `.so` original do upstream,
@@ -323,7 +332,7 @@ cd build/NFSU2-Revived-Android/android
 - Keystore de assinatura: `android/app/release.jks` (alias `nfsu2`, store/key
   `nfsu2release` — definido em `app/build.gradle`). Mantenha a mesma keystore
   para atualizar o app por cima (`adb install -r`); se trocar, desinstale antes.
-- Versão atual: `versionCode 230`, `versionName 2.3-ptbr`.
+- Versão atual: `versionCode 240`, `versionName 2.4-ptbr`.
 - A pasta `assets/datafix/` já está no repositório (17 MB) — o build a inclui
   automaticamente. As fontes do jogo em si não estão aqui.
 - Não é possível recompilar o guest (`SPEED2.EXE` → C99) sem o pipeline de
@@ -384,6 +393,7 @@ sem garantias.
 
 ## 📜 Histórico de versões
 
+- **v2.4-ptbr (240)** — cria automaticamente `nfsu2/SDATA/profile.txt` (sem isso o jogo fecha com “Cannot read game directory / Empty game directory” em instalação nova feita só com o APK); guia “sem PC” validado de ponta a ponta no celular (Chrome → RAR → permissão → corrida).
 - **v2.3-ptbr (230)** — fix do crash PowerVR (patch binário DXVK), datafix 2.3
   embutido no APK, README/mídia/documentação, teste clean install nos dois
   celulares.

@@ -46,3 +46,4 @@ Thumbs.db
 # Código-fonte completo do upstream NFS U2 Revived (não é nosso; link no README)
 build/NFSU2-Revived-Android/*
 !build/NFSU2-Revived-Android/android
+apk/NFSU2-PTBR-v2.3.apk

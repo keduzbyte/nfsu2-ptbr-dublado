@@ -448,6 +448,7 @@ public final class GameActivity extends NativeActivity {
             earlyGameRoot = LauncherActivity.gameRoot(this).getAbsolutePath();
         }
         activeGameRootPath = earlyGameRoot;
+        LauncherActivity.ensureSdataProfile(new java.io.File(earlyGameRoot));
         LauncherActivity.sCustomGamePath = earlyGameRoot;
         try {
             android.system.Os.setenv("NFSU2_DATA_DIR", earlyGameRoot, true);
