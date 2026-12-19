@@ -203,11 +203,20 @@ No final a estrutura **precisa** ficar assim:
 
    ![Corrida](screenshots/13_corrida_sem_pc_arcade.jpg)
 
-7. Quer ver o FPS? Toque no botão **FPS** no canto superior direito — o chip
+7. **Se o jogo abrir no free roam da carreira** (carro parado na cidade, HUD com
+   “Banco: …”, sem menu de corrida): o botão para entrar na corrida é o
+   **START** (pill à esquerda, acima das setas — envia Enter). Ele abre o
+   celular/SMS com a oferta de evento (ex.: *De: Scott — Assunto: Circuito*).
+   Dê um **toque rápido** em **Aceitar** (fica verde; o D-pad também alterna
+   entre Aceitar/Não aceitar) e confirme com **OK** (canto inferior direito).
+   O jogo mostra **CARREGANDO** e entra na corrida. O botão **⏩** do topo e o
+   **OK** mandam o mesmo Enter; o **M** (mapa, 5º ícone do topo) abre o mapa
+   mundial. Também dá para dirigir até um marcador de evento no mapa.
+8. Quer ver o FPS? Toque no botão **FPS** no canto superior direito — o chip
    “● NN FPS” aparece logo abaixo.
-8. Para mexer nos botões (mover, tamanho, opacidade): toque em **☰** → editor
+9. Para mexer nos botões (mover, tamanho, opacidade): toque em **☰** → editor
    → **SAVE**.
-9. Depois de tudo funcionando, você pode **apagar** de `Download` o `.7z`, a
+10. Depois de tudo funcionando, você pode **apagar** de `Download` o `.7z`, a
    pasta extraída e a pasta `MEGA` (se usou) para liberar ~7 GB — o jogo usa só
    `/storage/emulated/0/nfsu2` (~4 GB com a dublagem).
 
