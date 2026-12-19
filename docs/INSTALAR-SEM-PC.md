@@ -240,6 +240,7 @@ No final a estrutura **precisa** ficar assim:
 | **Não consigo escolher “Automática” na transmissão** | Use **toque rápido** (<0,1 s) em cima da opção. Toque longo é interpretado como arrastar. |
 | **Vozes em inglês** | Faltou copiar `(Opcional) 'Dublagem' por I.A` (MOVIES + SPEECH) por cima da pasta do jogo (passo 3.8). |
 | **Jogo lento / FPS baixo** | Confirme o preset **Modo Deus** no launcher e feche outros apps abertos. |
+| **“Session Interrupted — Android OS paused the graphics pipeline…”** (aparece ao voltar de tela desligada ou de outro app) | **Não é erro nem crash** — é o diálogo de recuperação do app, porque o Android pode pausar a “pipeline” gráfica quando o jogo fica em segundo plano. Toque em **Try Resume** para continuar de onde estava (testado: a corrida seguiu do mesmo ponto, ~52 FPS); se a tela ficar preta/travada o app reinicia sozinho em ~1 s. **Quick Restart** recarrega o jogo desde o começo (abertura); **Exit to Launcher** volta ao launcher. |
 | **Botões fora do lugar** | Toque em **☰** → editor de layout → arraste e **SAVE** (ou **RESET**). |
 
 ## Resumo em 6 linhas

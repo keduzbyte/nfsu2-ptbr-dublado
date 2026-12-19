@@ -212,6 +212,7 @@ drift; só caem para 44% quando o carro está em movimento e sem toque por 2,6 s
 | Quero reativar o “Modo Deus” | Launcher → preset **Modo Deus** (reaplica 60%, LOD mínimo, dxvk.conf, boost). |
 | Jogo abriu sem o chip de FPS | Toque no botão **FPS** no canto superior direito. |
 | FPS baixo em corrida | Use **Modo Deus**, feche apps em segundo plano; o limite é a CPU do guest (não a GPU). |
+| “Session Interrupted — Android OS paused the graphics pipeline…” ao voltar de tela desligada/app em segundo plano | Não é crash: é o diálogo de recuperação do app (`GameActivity.showRecoveryDialog`). **Try Resume** continua de onde estava (testado: corrida seguiu em ~52 FPS; se o loop estiver realmente parado o app chama o restart sozinho em 850 ms); **Quick Restart** recarrega o jogo do início; **Exit to Launcher** volta ao launcher. |
 
 ## 🧠 Como funciona por dentro
 
